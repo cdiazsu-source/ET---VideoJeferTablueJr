@@ -1,0 +1,9 @@
+node_modules/
+fuente/
+scratch/venv/
+scratch/*.wav
+scratch/*.jpg
+video-jefer/node_modules
+video-jefer/public/seq/
+video-jefer/out/frames/
+video-jefer/out/*.log
